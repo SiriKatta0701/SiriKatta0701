@@ -16,6 +16,7 @@ I build software that connects technical solutions with real business needs. My 
 ## Personal projects
 
 - **BucketList (in development):** A collaborative experience-planning platform with a Java/Spring Boot backend and React interface. Source code is currently private; the product is not yet publicly released.
+- **Parlytics (private prototype):** A collaborative NBA player-prop and parlay research application with statistical modeling, data ingestion, interactive analytics dashboards, background processing, and AI-assisted analysis. Built with Next.js, React, TypeScript, Python/FastAPI, PostgreSQL, Redis, and Docker. Research-only; model performance on live data has not been validated.
 - **Portfolio website:** A personal portfolio built with Next.js, React, TypeScript, and Tailwind CSS to present my experience, projects, and skills.
 
 ## Academic team projects
